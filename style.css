@@ -1,0 +1,154 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101418;
+}
+
+.wikicontainer {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.wikicontainer h1 {
+    font-size: 32px;
+    font-weight: 300;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.wikicontainer p {
+    margin-top: 3px;
+}
+
+.wikicontainer p strong {
+    background-color: #FFE49C;
+    padding: 2px 8px;
+}
+
+.genesiscontain{
+
+}
+
+.genesiscontain img{
+    width: 120px;
+    position: relative;
+    top: 130px;
+    left: 710px;
+}
+
+.langcontain{
+    text-align: center;
+    position: absolute;
+    height: 40px;
+    width: 60;
+    padding: 0 20px;
+}
+
+.langcontain:hover{
+    background-color: #27292D;
+    cursor: pointer;
+}
+
+.langcontain a{
+    text-decoration: none;
+    color: #88A3E8;
+    font-size: 16px;
+    font-weight: 700;
+    
+}
+
+.langcontain a:hover{
+    text-decoration: underline #88A3E8;
+}
+
+.langcontain p small{
+    color: #868C93;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+#lang1{
+    top: 120px;
+    left: 567px;
+}
+
+#lang2{
+    top: 180px;
+    left: 520px;
+}
+
+#lang3{
+    top: 240px;
+    left: 510px;
+}
+
+#lang4{
+    top: 300px;
+    left: 530px;
+}
+
+#lang5{
+    top: 360px;
+    left: 567px;
+}
+
+#lang6{
+    top: 120px;
+    right: 567px;
+}
+
+#lang7{
+    top:180px;
+    right: 520px;
+}
+
+#lang8{
+    top: 240px;
+    right: 510px;
+}
+
+#lang9{
+    top: 300px;
+    right: 530px;
+}
+
+#lang10{
+    top: 360px;
+    right: 567px;
+}
+
+.unlockdiv{
+    margin-top: 14%;
+    text-align: center;
+}
+
+.unlockdiv button{
+    background-color: #FFE49C;
+    padding: 0 40px;
+    height: 45px;
+    font-size: 14px;
+    font-weight: 700;
+    border: none;
+    border-radius: 2px;
+}
+
+.unlockdiv button:hover{
+    background-color: #27292D;
+    border: 1px solid #65696F;
+    color: #A6BBF5;
+}
+
+.learndiv{
+    text-align: center;
+    margin-top: 18px;
+}
+
+.learndiv p{
+    font-size: 12px;
+    font-weight: 400;
+    color: #EAECF0;
+}
